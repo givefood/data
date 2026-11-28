@@ -1,6 +1,48 @@
 <?xml version='1.0'?>
 <foodbanks>
     <foodbank>
+        <id>eeb4d649-69f4-47b1-b1df-a6c329696067</id>
+        <name>Arden Foodbank</name>
+        <alt_name/>
+        <slug>arden</slug>
+        <phone>07733551926</phone>
+        <secondary_phone/>
+        <email>info@arden.foodbank.org.uk</email>
+        <address>Minerva Mill Innovation Centre
+Station Road
+Alcester
+Warwickshire
+B49 5ET</address>
+        <postcode>B49 5ET</postcode>
+        <closed>false</closed>
+        <country>England</country>
+        <lat_lng>52.21695589999999,-1.8757256</lat_lng>
+        <network>Trussell</network>
+        <created>2020-01-16T10:18:15.502223</created>
+        <urls>
+            <self>https://www.givefood.org.uk/api/2/foodbank/arden/</self>
+            <html>https://www.givefood.org.uk/needs/at/arden/</html>
+            <homepage>https://arden.foodbank.org.uk</homepage>
+            <shopping_list>https://arden.foodbank.org.uk/give-help/donate-food/</shopping_list>
+        </urls>
+        <charity>
+            <registration_id>1214819</registration_id>
+            <register_url>https://register-of-charities.charitycommission.gov.uk/charity-details/?regid=1214819&amp;subid=0</register_url>
+        </charity>
+        <politics>
+            <parliamentary_constituency>Stratford-on-Avon</parliamentary_constituency>
+            <mp>Nadhim Zahawi</mp>
+            <mp_party>Conservative</mp_party>
+            <mp_parl_id>4113</mp_parl_id>
+            <ward>Alcester West</ward>
+            <district>Stratford-on-Avon</district>
+            <urls>
+                <self>https://www.givefood.org.uk/api/2/constituency/stratford-on-avon/</self>
+                <html>https://www.givefood.org.uk/needs/in/constituency/stratford-on-avon/</html>
+            </urls>
+        </politics>
+    </foodbank>
+    <foodbank>
         <id>b3731d8f-9bfd-4f93-a451-19f57a25d077</id>
         <name>Meon Valley Foodbank</name>
         <alt_name/>
@@ -42334,47 +42376,6 @@ BN3 3RE</address>
             <urls>
                 <self>https://www.givefood.org.uk/api/2/constituency/hove-and-portslade/</self>
                 <html>https://www.givefood.org.uk/needs/in/constituency/hove-and-portslade/</html>
-            </urls>
-        </politics>
-    </foodbank>
-    <foodbank>
-        <id>eeb4d649-69f4-47b1-b1df-a6c329696067</id>
-        <name>Arden Foodbank</name>
-        <alt_name/>
-        <slug>arden</slug>
-        <phone>07733551926</phone>
-        <secondary_phone/>
-        <email>ardenfoodbank@gmail.com</email>
-        <address>c/o Globe House
-The Priory
-Alcester
-B49 5DZ</address>
-        <postcode>B49 5DZ</postcode>
-        <closed>false</closed>
-        <country>England</country>
-        <lat_lng>52.2140168,-1.872933</lat_lng>
-        <network>Trussell</network>
-        <created>2020-01-16T10:18:15.502223</created>
-        <urls>
-            <self>https://www.givefood.org.uk/api/2/foodbank/arden/</self>
-            <html>https://www.givefood.org.uk/needs/at/arden/</html>
-            <homepage>https://arden.foodbank.org.uk</homepage>
-            <shopping_list>https://arden.foodbank.org.uk/give-help/donate-food/</shopping_list>
-        </urls>
-        <charity>
-            <registration_id>1214819</registration_id>
-            <register_url>https://register-of-charities.charitycommission.gov.uk/charity-details/?regid=1214819&amp;subid=0</register_url>
-        </charity>
-        <politics>
-            <parliamentary_constituency>Stratford-on-Avon</parliamentary_constituency>
-            <mp>Nadhim Zahawi</mp>
-            <mp_party>Conservative</mp_party>
-            <mp_parl_id>4113</mp_parl_id>
-            <ward>Alcester West</ward>
-            <district>Stratford-on-Avon</district>
-            <urls>
-                <self>https://www.givefood.org.uk/api/2/constituency/stratford-on-avon/</self>
-                <html>https://www.givefood.org.uk/needs/in/constituency/stratford-on-avon/</html>
             </urls>
         </politics>
     </foodbank>
