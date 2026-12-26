@@ -8,9 +8,9 @@ There is more information about our data, a few rules about how to use it, and s
 ### Give Food
 | Data | CSV | GeoJSON | JSON | XML | YAML | View |
 | --- | :-: | :-: | :-: | :-: | :-: | --- |
-| [Food banks](https://www.givefood.org.uk/api/2/docs/#foodbanks) | [CSV](foodbanks.csv) | [GeoJSON](foodbanks.geojson) |  | [XML](foodbanks.xml) | [YAML](foodbanks.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/foodbanks.csv) |
-| [Locations](https://www.givefood.org.uk/api/2/docs/#locations) | [CSV](locations.csv) | [GeoJSON](locations.geojson) |  | [XML](locations.xml) | [YAML](locations.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/locations.csv) |
-| [Donation points](https://www.givefood.org.uk/api/2/docs/#donationpoints) | [CSV](donationpoints.csv) |  |  |  |  | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/donationpoints.csv) |
+| [Food banks](https://www.givefood.org.uk/api/2/docs/#foodbanks) | [CSV](foodbanks.csv) | [GeoJSON](foodbanks.geojson) | [JSON](foodbanks.json) | [XML](foodbanks.xml) | [YAML](foodbanks.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/foodbanks.csv) |
+| [Locations](https://www.givefood.org.uk/api/2/docs/#locations) | [CSV](locations.csv) | [GeoJSON](locations.geojson) | [JSON](locations.json) | [XML](locations.xml) | [YAML](locations.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/locations.csv) |
+| [Donation points](https://www.givefood.org.uk/api/2/docs/#donationpoints) | [CSV](donationpoints.csv) | [GeoJSON](donationpoints.geojson) |  |  |  | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/donationpoints.csv) |
 | [Needs](https://www.givefood.org.uk/api/2/docs/#needs) | [CSV](needs.csv) |  | [JSON](needs.json) | [XML](needs.xml) | [YAML](needs.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/needs.csv) |
 | [Constituencies](https://www.givefood.org.uk/api/2/docs/#constituencies) | [CSV](constituencies.csv) |  | [JSON](constituencies.json) | [XML](constituencies.xml) | [YAML](constituencies.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/constituencies.csv) |
 
