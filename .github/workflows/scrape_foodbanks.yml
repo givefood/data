@@ -15,7 +15,7 @@ jobs:
       uses: actions/checkout@v2
     - name: Fetch latest CSV data
       run: |-
-        curl https://www.givefood.org.uk/api/1/foodbanks/?format=csv > foodbanks.csv
+        curl -f https://www.givefood.org.uk/api/2/foodbanks/?format=csv > foodbanks.csv
     - name: Fetch latest YAML data
       run: |-
         curl https://www.givefood.org.uk/api/2/foodbanks/?format=yaml > foodbanks.yaml
@@ -32,4 +32,5 @@ jobs:
         git add -A
         timestamp=$(date -u)
         git commit -m "Latest food banks data: ${timestamp}" || exit 0
+        git pull --rebase
         git push
