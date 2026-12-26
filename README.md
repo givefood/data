@@ -12,7 +12,7 @@ There is more information about our data, a few rules about how to use it, and s
 | [Locations](https://www.givefood.org.uk/api/2/docs/#locations) | [CSV](locations.csv) | [GeoJSON](locations.geojson) |  | [XML](locations.xml) | [YAML](locations.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/locations.csv) |
 | [Donation points](https://www.givefood.org.uk/api/2/docs/#donationpoints) | [CSV](donationpoints.csv) |  |  |  |  | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/donationpoints.csv) |
 | [Needs](https://www.givefood.org.uk/api/2/docs/#needs) | [CSV](needs.csv) |  | [JSON](needs.json) | [XML](needs.xml) | [YAML](needs.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/needs.csv) |
-| [Constituencies](https://www.givefood.org.uk/api/2/docs/#constituencies) | [CSV](constituencies.csv) |  |  |  |  | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/constituencies.csv) |
+| [Constituencies](https://www.givefood.org.uk/api/2/docs/#constituencies) | [CSV](constituencies.csv) |  | [JSON](constituencies.json) | [XML](constituencies.xml) | [YAML](constituencies.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/constituencies.csv) |
 
 The names link to a description of the fields in our API documentation.
 
