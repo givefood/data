@@ -13,6 +13,9 @@ jobs:
     steps:
     - name: Check out this repo
       uses: actions/checkout@v2
+    - name: Fetch latest CSV data
+      run: |-
+        curl -f https://www.givefood.org.uk/api/2/needs/?format=csv > needs.csv
     - name: Fetch latest JSON data
       run: |-
         curl https://www.givefood.org.uk/api/2/needs/ > needs.json
@@ -29,4 +32,5 @@ jobs:
         git add -A
         timestamp=$(date -u)
         git commit -m "Latest need data: ${timestamp}" || exit 0
+        git pull --rebase
         git push

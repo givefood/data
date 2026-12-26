@@ -6,19 +6,21 @@ There is more information about our data, a few rules about how to use it, and s
 
 ## Data formats
 ### Give Food
-* foodbanks.csv https://www.givefood.org.uk/api/1/
+* foodbanks.csv https://www.givefood.org.uk/api/2/docs/#foodbanks
 * foodbanks.geojson https://www.givefood.org.uk/api/2/docs/#foodbanks
 * foodbanks.yaml https://www.givefood.org.uk/api/2/docs/#foodbanks
+* locations.csv https://www.givefood.org.uk/api/2/docs/#locations
 * locations.geojson https://www.givefood.org.uk/api/2/docs/#locations
 * locations.yaml https://www.givefood.org.uk/api/2/docs/#locations
+* donationpoints.csv https://www.givefood.org.uk/api/2/docs/#donationpoints
+* needs.csv https://www.givefood.org.uk/api/2/docs/#needs
 * needs.json https://www.givefood.org.uk/api/2/docs/#needs
-* dumps/donationpoints.csv, dumps/donationpoints.json, dumps/donationpoints.xml https://www.givefood.org.uk/api/
-* dumps/foodbanks.csv, dumps/foodbanks.json, dumps/foodbanks.xml https://www.givefood.org.uk/api/
+* constituencies.csv https://www.givefood.org.uk/api/2/docs/#constituencies
 
 ## You may also enjoy
 * https://flatdata.app/github.com/givefood/data/foodbanks.csv
-* https://flatdata.app/github.com/givefood/data/dumps/donationpoints.csv
-* https://flatdata.app/github.com/givefood/data/dumps/foodbanks.csv
+* https://flatdata.app/github.com/givefood/data/donationpoints.csv
+* https://flatdata.app/github.com/givefood/data/locations.csv
 * Dashboards https://www.givefood.org.uk/dashboard/
 
 ## About Us
