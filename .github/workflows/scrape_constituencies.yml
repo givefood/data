@@ -13,9 +13,18 @@ jobs:
     steps:
     - name: Check out this repo
       uses: actions/checkout@v2
-    - name: Fetch latest data
+    - name: Fetch latest CSV data
       run: |-
         curl -f https://www.givefood.org.uk/api/2/constituencies/?format=csv > constituencies.csv
+    - name: Fetch latest JSON data
+      run: |-
+        curl -f https://www.givefood.org.uk/api/2/constituencies/ > constituencies.json
+    - name: Fetch latest XML data
+      run: |-
+        curl -f https://www.givefood.org.uk/api/2/constituencies/?format=xml > constituencies.xml
+    - name: Fetch latest YAML data
+      run: |-
+        curl -f https://www.givefood.org.uk/api/2/constituencies/?format=yaml > constituencies.yaml
     - name: Commit and push if it changed
       run: |-
         git config user.name "Automated"
