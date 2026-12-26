@@ -23,5 +23,5 @@ jobs:
         git add -A
         timestamp=$(date -u)
         git commit -m "Latest donation points data: ${timestamp}" || exit 0
-        git pull --rebase
+        git pull --rebase origin "$GITHUB_REF_NAME"
         git push
