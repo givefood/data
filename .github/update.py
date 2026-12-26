@@ -26,7 +26,7 @@ API = "https://www.givefood.org.uk/api/2"
 FORMATS = {
     "foodbanks": ["csv", "geojson", "json", "xml", "yaml"],
     "locations": ["csv", "geojson", "json", "xml", "yaml"],
-    "donationpoints": ["csv", "geojson"],
+    "donationpoints": ["csv", "geojson", "json", "xml", "yaml"],
     "needs": ["csv", "json", "xml", "yaml"],
     "constituencies": ["csv", "json", "xml", "yaml"],
 }
