@@ -24,9 +24,9 @@ import yaml
 
 API = "https://www.givefood.org.uk/api/2"
 FORMATS = {
-    "foodbanks": ["csv", "geojson", "xml", "yaml"],
-    "locations": ["csv", "geojson", "xml", "yaml"],
-    "donationpoints": ["csv"],
+    "foodbanks": ["csv", "geojson", "json", "xml", "yaml"],
+    "locations": ["csv", "geojson", "json", "xml", "yaml"],
+    "donationpoints": ["csv", "geojson"],
     "needs": ["csv", "json", "xml", "yaml"],
     "constituencies": ["csv", "json", "xml", "yaml"],
 }
