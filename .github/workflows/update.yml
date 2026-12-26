@@ -1,0 +1,62 @@
+name: Update data
+
+on:
+  schedule:
+    - cron: '4-54/10 * * * *' # needs
+    - cron: '9 * * * *' # food banks, locations and donation points
+    - cron: '39 0 * * *' # constituencies
+  push:
+    branches: [main]
+  # Fetches and checks everything, but saves nothing
+  pull_request:
+    paths: ['.github/**']
+  workflow_dispatch:
+    inputs:
+      allow_smaller:
+        description: Save files even if they have far fewer records than before
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# One run at a time, so runs can't reject each other's pushes. The rest wait their turn.
+concurrency:
+  group: update-data-${{ github.ref }}
+  queue: max
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # The latest commit, not the one from when a waiting run was queued
+          ref: ${{ github.ref }}
+
+      - name: Fetch and check
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          ALLOW_SMALLER: ${{ inputs.allow_smaller }}
+        run: |
+          case "$SCHEDULE" in
+            '4-54/10 * * * *') data='needs' ;;
+            '9 * * * *') data='foodbanks locations donationpoints' ;;
+            '39 0 * * *') data='constituencies' ;;
+            *) data='foodbanks locations donationpoints needs constituencies' ;;
+          esac
+          python3 .github/update.py $data
+
+      # Runs even if a file failed, to save the ones that passed
+      - name: Commit and push if anything changed
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+        run: |
+          git config user.name "Automated"
+          git config user.email "actions@users.noreply.github.com"
+          for name in foodbanks locations donationpoints needs constituencies; do
+            git add "$name".*
+            git diff --cached --quiet || git commit -m "Latest $name data: $(date -u)"
+          done
+          git pull --rebase origin main
+          git push origin HEAD:main
