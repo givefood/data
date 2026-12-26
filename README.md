@@ -14,8 +14,7 @@ There is more information about our data, a few rules about how to use it, and s
 | [Needs](https://www.givefood.org.uk/api/2/docs/#needs) | [CSV](needs.csv) |  | [JSON](needs.json) | [XML](needs.xml) | [YAML](needs.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/needs.csv) |
 | [Constituencies](https://www.givefood.org.uk/api/2/docs/#constituencies) | [CSV](constituencies.csv) |  | [JSON](constituencies.json) | [XML](constituencies.xml) | [YAML](constituencies.yaml) | [![Open in Flat Data](https://flatdata.app/badge.svg)](https://flatdata.app/github.com/givefood/data/constituencies.csv) |
 
-## You may also enjoy
-* Dashboards https://www.givefood.org.uk/dashboard/
+You may also enjoy our dashboards: https://www.givefood.org.uk/dashboard/
 
 ## About Us
 We maintain the largest publicly available database of food banks in the UK and currently cover nearly 3000 locations.
